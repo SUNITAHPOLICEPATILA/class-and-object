@@ -13,4 +13,12 @@ public:
     float getArea() {
         return PI * radius * radius;
     }
+    float getPerimeter() {
+        return 2 * PI * radius;
+    }
+};
+
+int main() {
+    Circle c1;
+    float r;
 
