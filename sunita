@@ -21,4 +21,14 @@ public:
 int main() {
     Circle c1;
     float r;
+std::cout << "Enter the radius of the circle: ";
+    std::cin >> r;
+
+    c1.setRadius(r);
+
+    std::cout << "Area of the circle: " << c1.getArea() << std::endl;
+    std::cout << "Perimeter of the circle: " << c1.getPerimeter() << std::endl;
+
+    return 0;
+}
 
